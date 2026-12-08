@@ -1,0 +1,14 @@
+{
+  "strategy": "chunked",
+  "chunk_length": 510,
+  "head": 128,
+  "tail": 382,
+  "C": 0.1,
+  "seed": 10,
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "weighting": "balanced",
+  "label_map": {
+    "0": "negative",
+    "1": "positive"
+  }
+}
