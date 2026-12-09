@@ -11,7 +11,7 @@ The purpose of this assignment is to classify movie reviews as negative (0) or p
 - `public_test_predictions.csv` - predictions on `public_test.csv` (`id, predicted_label`)
 - `embeddings/` - cached training embeddings (skips the slow embedding step when doing re-runs)
 - `cv_results.csv` - cross-validation results for all 16 settings
-- `data/` - `train.csv`, `public_test.csv`1
+- `data/` - `train.csv`, `public_test.csv`
 
 ## Setup
 This requires `Python 3.12+` and `Git LFS` (the encoder weights are stored with LFS).
