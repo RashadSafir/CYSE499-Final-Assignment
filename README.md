@@ -31,4 +31,4 @@ pip install -r requirements.txt
 Open `stage1_notebook.ipynb`, then select the `.venv` kernel, and run ``Restart -> Run All``. It runs on the CPU only. The first run would download the encoder (which is about 130 MB). The cached training embeddings load from `embeddings/`, and embedding the public test takes a few minutes. For Stage 2, open `stage2_notebook.ipynb` and run ``Restart -> Run All``. This loads the Stage 1 checkpoint and predicts `hidden_test.csv`, which does end up taking a few minutes. 
 
 ## Reloading the model without retraining
-Cell 8 of the notebook loads the encoder, tokenizer, and head from `model_checkpoint/`, embeds the new reviews with `embed_chunked`, and predicts with the loaded head. 
+Cell 8 of `stage1_notebook.ipynb` (and Cell 1 of `stage2_notebook.ipynb`) loads the encoder, tokenizer, and head from `model_checkpoint/`, embeds the new reviews with `embed_chunked`, and predicts with the loaded head. 
